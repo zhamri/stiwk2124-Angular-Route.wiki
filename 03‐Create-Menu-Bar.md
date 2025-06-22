@@ -26,7 +26,7 @@ export const routes: Routes = [
 ```
 
 
-## app.ts
+## Import `RouterOutlet` in app.ts
 ```
 import { RouterOutlet } from '@angular/router';
 import {NavBar} from './nav-bar/nav-bar';
@@ -55,7 +55,7 @@ import {NavBar} from './nav-bar/nav-bar';
 ```
 
 
-## nav-bar.ts
+## Import `RouterLink` in nav-bar.ts
 
 ```
 import {RouterLink} from '@angular/router';
