@@ -2,7 +2,7 @@
 
 ```html
         <li class="nav-item">
-          <a class="nav-link" routerLink="/login" routerLinkActive="active">Login</a>
+          <a class="nav-link" routerLink="/login" routerLinkActive="menu-active">Login</a>
         </li>
 ```
 
@@ -21,7 +21,7 @@ import {RouterLink, RouterLinkActive} from '@angular/router';
 
 ## nav-bar.css
 ```css
-.active {
+.menu-active {
   font-weight: bold;
   color: darkblue !important;
   text-decoration: underline;
