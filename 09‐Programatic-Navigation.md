@@ -28,3 +28,19 @@ export class Courses {
   }
 }
 ```
+
+## OR use inject(Router)
+```ts
+import {inject} from '@angular/core';
+import {Router} from '@angular/router';
+
+export class Courses {
+
+  router = inject(Router)
+
+  goToCourse(courseCode: string) {
+    this.router.navigate(['courses', courseCode]);
+  }
+}
+
+```
