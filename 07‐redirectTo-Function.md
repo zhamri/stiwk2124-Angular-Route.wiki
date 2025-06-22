@@ -1,4 +1,4 @@
-## redirectTo Function
+## app.routes.ts
 
 ```ts
 export const routes: Routes = [
