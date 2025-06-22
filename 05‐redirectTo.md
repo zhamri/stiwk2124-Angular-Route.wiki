@@ -1,4 +1,4 @@
-## redirectTo
+## app.routes.ts
 
 ```typescript
 export const routes: Routes = [
