@@ -1,4 +1,4 @@
-## app.route.ts
+## app.routes.ts
 
 ```ts
   {
